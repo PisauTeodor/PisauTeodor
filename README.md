@@ -3,8 +3,9 @@
 Student în anul II la **UPG Ploiești / Specializarea Informatică**, pasionat de dezvoltarea software și algoritmică.
 
 ## 💻 Tehnologii și limbaje
-
-- **Limbaje de programare:** C, C++, Python, Java, SQL
-- **Dezvoltare Web:** HTML5, CSS3, JavaScript
-- **Unelte & Medii:** Git, GitHub, VS Code, Code::Blocks
-
+* **Limbaje:** C, C++, Python, SQL
+* **Tehnologii:** Git, GitHub, Code::Blocks, VS Code, Linux
+* **Concepte:** Structuri de date și algoritmi, Programare orientată pe obiecte
+## Educație
+* **2025 – Prezent:** Studii de Licență în Informatică, **UPG Ploiești**
+* **2018 – 2022:** Colegiul Ferdinand I – Profil *Matematica-Informatica*
